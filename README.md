@@ -297,13 +297,13 @@ Each member is saved on a separate line.
 
 The program creates this file automatically when member information is saved.
 
-## Limitations
+## Things lacking
 
 There are still a few things that could be improved in the project:
 
-1. Only member information is saved. Membership plans and payments are not saved after closing the program.
-2. Members need to exit using option 9 to save their information.
-3. The program currently allows members to have the same ID.
+1. Only member information is saved but the Membership plans and payments are not saved after closing the program.
+2. Members need to exit using option 9 to save their information which means it is not automated.
+3. The program currently allows members to have the same ID which is not unique.
 4. Payments can be recorded without checking whether the member exists.
 5. Payments start as unpaid, but the menu does not currently include an option to mark them as paid.
 6. Names containing commas can cause problems when saving information in the text file.
@@ -312,7 +312,7 @@ These are some areas I would like to improve in the future.
 
 ## Future Improvements
 
-If I continue developing this project, I would like to add:
+If I continue developing this project I would probably like to add:
 
 - An option to update member information.
 - An option to mark payments as paid.
@@ -323,24 +323,14 @@ If I continue developing this project, I would like to add:
 - A better way to store information using JSON or a database.
 - Membership joining and expiry dates.
 
-## Troubleshooting
-
-| Problem | Possible Solution |
-|---|---|
-| `IndentationError` | Check that your code uses consistent indentation. |
-| `SyntaxError` | Check your brackets, quotation marks and spelling. |
-| `ModuleNotFoundError` | Make sure all Python files are in the same folder and correctly named. |
-| `No saved members file found` | This is normal when running the program for the first time. |
-| `python` not recognised | Try running the program using `python3 main.py`. |
-
 ## Final Thoughts
 
-Building this project helped me understand Python better, especially classes, objects, functions, lists and file handling.
+Building this project helped me understand Python better, especially classes, objects, functions, lists and file handling
 
 I also learned how to split a larger program into smaller files instead of putting everything into one file.
 
-This was a good learning experience and a chance to practise what I have learned in Python.
+This was a good learning experience and a chance to practise what I have learned in Python in my class with my professor.
 
 ---
 
-**Created by: Rao Muhammad Ibrahim**
+**Rao Muhammad Ibrahim**
