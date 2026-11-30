@@ -1,4 +1,4 @@
-
+# The main where all data is retrieved from the Gym, **Members, Membeship, Payment classes.**
 from gym import Gym
 from member import Member
 from membership import Membership
