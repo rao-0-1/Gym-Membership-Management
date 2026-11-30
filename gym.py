@@ -2,8 +2,7 @@ from member import Member
 from membership import Membership
 from payment import Payment
 
-class Gym:
-    """Manages the gym membership system."""
+class Gym: # Manages the gym membership system
 
     def __init__(self, gym_name):
         self.gym_name = gym_name
