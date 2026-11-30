@@ -1,5 +1,4 @@
-class Payment:
-    # Represents a gym membership payment.
+class Payment: # Represents a gym membership payment.
 
     def __init__(self, payment_id, member_id, amount):
         # Initialise payment information
