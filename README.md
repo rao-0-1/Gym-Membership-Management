@@ -205,24 +205,6 @@ The files are connected and each one has a different job.
 
 For example, when someone adds a new member, `main.py` collects their information and creates a `Member` object. It then sends that object to `gym.py`, which adds it to the members list.
 
-## Code Overview
-
-While building this project, I learned about some important Python concepts.
-
-| Python Concept | What I Learned |
-|---|---|
-| Classes | How to create blueprints for objects. |
-| Objects | How to create individual members, plans and payments. |
-| `self` | How an object accesses its own information. |
-| `__init__` | How to initialise objects when they are created. |
-| Methods | How to create functions inside classes. |
-| Lists | How to store multiple members, plans and payments. |
-| Loops | How to go through stored information. |
-| If statements | How to make decisions in the program. |
-| File handling | How to save and load information. |
-| Exception handling | How to deal with errors without immediately stopping the program. |
-| Imports | How to connect different Python files. |
-
 ### 1. member.py
 
 This file contains the `Member` class.
@@ -296,19 +278,6 @@ For example:
 Each member is saved on a separate line.
 
 The program creates this file automatically when member information is saved.
-
-## Things lacking
-
-There are still a few things that could be improved in the project:
-
-1. Only member information is saved but the Membership plans and payments are not saved after closing the program.
-2. Members need to exit using option 9 to save their information which means it is not automated.
-3. The program currently allows members to have the same ID which is not unique.
-4. Payments can be recorded without checking whether the member exists.
-5. Payments start as unpaid, but the menu does not currently include an option to mark them as paid.
-6. Names containing commas can cause problems when saving information in the text file.
-
-These are some areas I would like to improve in the future.
 
 ## Future Improvements
 
