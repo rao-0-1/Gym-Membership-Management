@@ -1,3 +1,4 @@
+# The gym class where all data is retrieved from the Gym, Member, Membeship, Payment classes.
 from member import Member
 from membership import Membership
 from payment import Payment
@@ -69,7 +70,7 @@ class Gym: # Manages the gym membership system
             print("Error saving members:", error)
 
     def load_members(self):
-        """Load gym members from a text file."""
+        """Load gym members from a text file.""" # member.txt basically
         try:
             with open("members.txt", "r") as file:
                 self.members = []
