@@ -1,5 +1,4 @@
-class Membership:
-    # Manages gym membership plans.
+class Membership: # Manages gym membership plans.
 
     def __init__(self, plan_name, duration, price):
         self.plan_name = plan_name
