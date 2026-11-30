@@ -40,7 +40,7 @@ The program allows users to:
 
 Before running the project, you need:
 
-- **Python:** Version 3.6 or above.
+- **Python:** Version 3.6+
 - **Code editor:** PyCharm, VS Code or another Python editor.
 - **Terminal:** To run the program.
 
