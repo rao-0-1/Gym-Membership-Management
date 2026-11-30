@@ -1,5 +1,4 @@
-class Member: # creates a class called member
-    # Represents a gym member.
+class Member: # create a class for members which represents a gym member.
 
     def __init__(self, member_id, name, age, phone):
         self.member_id = member_id
@@ -8,7 +7,7 @@ class Member: # creates a class called member
         self.phone = phone
 
     def display_member(self):
-        # Display the member's information.
+        # This shows the member's information.
         print("\n--- Member Information ---")
         print("ID:", self.member_id)
         print("Name:", self.name)
