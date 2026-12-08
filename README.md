@@ -107,20 +107,20 @@ The main menu should appear.
 
 Each Python file has its own responsibility.
 
-| File | Purpose |
-|---|---|
-| `main.py` | Displays the menu and handles user input. |
-| `gym.py` | Manages members, plans and payments. |
-| `member.py` | Stores information about gym members. |
-| `membership.py` | Manages membership plans. |
-| `payment.py` | Stores payment information. |
-| `members.txt` | Saves member information. |
+## File Purpose
+
+`main.py` Displays the menu and handles user input.
+`gym.py` Manages members, plans and payments.
+`member.py` Stores information about gym members.
+`membership.py` Manages membership plans.
+`payment.py` Stores payment information.
+`members.txt` Saves member information.
 
 ## How to Use the Program
 
 When you run `main.py`, the following menu appears:
 
-```text
+##```text
 ================================
    GYM MEMBERSHIP MANAGEMENT
 ================================
@@ -134,13 +134,13 @@ When you run `main.py`, the following menu appears:
 8. Display all payments
 9. Exit
 Choose an option (1-9):
-```
+##```
 
 Enter the number of the option you want and press Enter.
 
 ### Example 1: Adding a Member
 
-```text
+##```text
 Choose an option (1-9): 1
 
 Enter member ID: 1234
@@ -149,11 +149,11 @@ Enter member age: 20
 Enter phone number: 9887
 
 Member added successfully!
-```
+##```
 
 ### Example 2: Searching for a Member
 
-```text
+##```text
 Choose an option (1-9): 3
 
 Enter member ID to search: 1234
@@ -163,27 +163,27 @@ ID: 1234
 Name: John
 Age: 20
 Phone: 9887
-```
+##```
 
 ### Example 3: Adding a Membership Plan
 
-```text
+##```text
 Enter membership plan name: Monthly
 Enter membership duration: 1 month
 Enter membership price: 30
 
 Membership plan added successfully!
-```
+##```
 
 ### Example 4: Recording a Payment
 
-```text
+##```text
 Enter payment ID: P001
 Enter member ID: 1234
 Enter payment amount: 30
 
 Payment recorded successfully!
-```
+##```
 
 ### Exiting the Program
 
