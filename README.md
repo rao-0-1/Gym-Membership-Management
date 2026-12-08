@@ -1,304 +1,251 @@
-# Gym Membership Management System
+The Gym Membership Management System is a project.
 
-## About the Project
+This Python Gym Membership Management System is simple.
 
-This is a simple Gym Membership Management System made using Python.
+I created this project to simplify gym membership, payment, and member management. The terminal menu lets users manage information instead of keeping it in a notebook.
 
-I created this project to make it easier for a gym to manage its members, membership plans and payments. Instead of keeping everything in a notebook, users can manage the information through a menu in the terminal.
+This project was about practicing Python, using classes and objects, and understanding how Python files work together.
 
-The main goal of this project was to practise Python, learn how to use classes and objects, and understand how different Python files can work together.
+Contents Table
 
-## Table of Contents
+1. [Project features]
+2. [Requirements]
+3. [Setting Up]
+4. Project structure
+5. [How to Use the Programme]
+6. [How Files Work Together]
+7. Code overview
+8. Limitations
+9. Future Improvements
 
-1. [Project Features](#project-features)
-2. [Requirements](#requirements)
-3. [How to Set Up](#how-to-set-up)
-4. [Project Structure](#project-structure)
-5. [How to Use the Program](#how-to-use-the-program)
-6. [How the Files Work Together](#how-the-files-work-together)
-7. [Code Overview](#code-overview)
-8. [Limitations](#limitations)
-9. [Future Improvements](#future-improvements)
+Project Features
 
-## Project Features
+The programme lets users:
 
-The program allows users to:
+Recruit gym members.
+Check out all registered members.
+- Find members by ID.
+System members should be removed.
+Plan memberships.
+Browse membership plans.
+Register member payments.
+Check payment history.
+- Save member data as text.
+Load saved member data at programme start.
 
-- Add new gym members.
-- View all registered members.
-- Search for members using their ID.
-- Remove members from the system.
-- Create membership plans.
-- View available membership plans.
-- Record member payments.
-- View payment records.
-- Save member information in a text file.
-- Load saved member information when the program starts.
+Required
 
-## Requirements
+Pre-project requirements:
 
-Before running the project, you need:
+Version 3.6+ of PythonPyCharm, VS Code, or another Python editor.
+Run the programme (Terminal).
 
-- **Python:** Version 3.6+
-- **Code editor:** PyCharm, VS Code or another Python editor.
-- **Terminal:** To run the program.
-
-I developed this project using Python and PyCharm on a MacBook.
-
-## How to Set Up
+I used Python and PyCharm on a MacBook to develop this project. ## Setup
 
 Follow these steps to run the project on your computer.
 
-### Step 1: Create a project folder
+Step 1: Make a project folder
 
-Create a new folder called `gym_project`.
+Make a gym_project folder.
 
-### Step 2: Create the Python files
+Step 2: Make Python files
 
-Inside the folder, create these files:
+Create these files in the folder:
 
-```text
-gym_project/
-│
-├── main.py
-├── gym.py
-├── member.py
-├── membership.py
-├── payment.py
-└── members.txt
-```
+Text gym_project/ │ ├── main.py ├── gym.py ├── member.py, membership.py, payment.py
+Members.txt
 
-The `members.txt` file can be created automatically when the program saves member information.
 
-### Step 3: Add the code
+The programme can automatically create members.txt when saving member data.
 
-Copy the correct Python code into each file.
+Add code in step 3.
 
-Make sure the file names are correct because the files import information from each other.
+Copy the right Python code to each file.
 
-### Step 4: Check your code
+Correct file names are important because files import information from each other.
 
-While working on this project, I sometimes faced indentation and syntax errors.
+Step 4: Code check
 
-Make sure:
-- Your indentation is correct.
-- You use the correct quotation marks.
-- Your file names are spelled correctly.
-- Your code is saved.
+I encountered indentation and syntax errors on this project.
 
-### Step 5: Run the program
+Make sure:Your indentation is right.
+You use proper quotation marks.
+You spell file names correctly.Code saved.
 
-Open your terminal and enter:
+Step 5: Run the programme
 
-```bash
-cd gym_project
-python main.py
-```
+Enter this in your terminal:
 
-If your Mac uses `python3`, enter:
+bash cd gym_project python main.py
 
-```bash
-python3 main.py
-```
 
-The main menu should appear.
+If your Mac uses Python3, enter:
 
-## Project Structure
+Run bash python3 main.py
 
-Each Python file has its own responsibility.
 
-## File Purpose
+Display the main menu. ## Project Structure
 
-`main.py` Displays the menu and handles user input.
-`gym.py` Manages members, plans and payments.
-`member.py` Stores information about gym members.
-`membership.py` Manages membership plans.
-`payment.py` Stores payment information.
-`members.txt` Saves member information.
+File Purpose: Each Python file has its own responsibility.
 
-## How to Use the Program
+main.py displays menus and accepts input.
+gym.py controls membership, plans, and payments.
+Fitness member data is stored in member.py.
+membership.py Plans memberships.
+payment.py stores payment data.
+members.txt stores member data.
 
-When you run `main.py`, the following menu appears
+How to Use Programme
 
-```text
-================================
-   GYM MEMBERSHIP MANAGEMENT
-================================
-1. Add a new member
-2. Display all members
-3. Search for a member
-4. Remove a member
-5. Add a membership plan
-6. Display membership plans
-7. Record a payment
+The following menu appears when running main.py:
+
+text ================================
+   Managing gym memberships:
+1. Invite newcomer
+2. Show all members
+3. Find a member
+4. Deleting member
+5. Offer membership
+6. Show membership plans
+7. Register payments
 8. Display all payments
 9. Exit
-Choose an option (1-9):
-##```
+Pick one (1-9):
+## Enter the desired option number and press Enter.
 
-Enter the number of the option you want and press Enter.
+Example 1: Member Addition
 
-### Example 1: Adding a Member
+##text
+Choose 1-9: 1
 
-##```text
-Choose an option (1-9): 1
+Use member ID 1234.
+Member name: John
+Age of member: 20
+Phone number: 9887
 
-Enter member ID: 1234
-Enter member name: John
-Enter member age: 20
-Enter phone number: 9887
+Member added successfully! ##
 
-Member added successfully!
-##```
+Example 2: Member Search
+Option 1-9: 3
 
-### Example 2: Searching for a Member
-
-##```text
-Choose an option (1-9): 3
-
-Enter member ID to search: 1234
-
---- Member Information ---
-ID: 1234
+Search by member ID: 1234
+Information about member ID: 1234
 Name: John
-Age: 20
-Phone: 9887
-##```
+Age: 20 Phone: 9887 ##
 
-### Example 3: Adding a Membership Plan
+Examples: Adding a Membership Plan
+Name membership plan: Monthly
+Membership length: 1 month
+Membership cost: 30
 
-##```text
-Enter membership plan name: Monthly
-Enter membership duration: 1 month
-Enter membership price: 30
+Added membership plan successfully!
 
-Membership plan added successfully!
-##```
+In Example 4, a payment is recorded.
+Enter P001 payment ID.
+Use member ID 1234.
+Enter payment: 30
 
-### Example 4: Recording a Payment
+Payment recorded successfully! ##
 
-##```text
-Enter payment ID: P001
-Enter member ID: 1234
-Enter payment amount: 30
+Leaving the Programme
 
-Payment recorded successfully!
-##```
+Select option 9 to save member data and close the programme.
 
-### Exiting the Program
+Important: Always exit via option 9 to save members.
 
-Choose option 9 to save the member information and close the program.
+How Files Work Together
 
-**Important:** Always exit using option 9 so your members are saved.
+The files are linked and have different functions.
+main.py displays the menu and accepts user input.
+gym.py manages user choices and the system.
+member.py holds member info.-- membership.py stores membership plan info.
+payment.py stores payment info.
+- members.txt stores member data between sessions.
 
-## How the Files Work Together
+When someone joins, main.py creates a Member object with their information. After sending the object to gym.py, it is added to the members list. #### 1. member.py
 
-The files are connected and each one has a different job.
+Member class is in this file.
 
-- `main.py` displays the menu and receives information from the user.
-- `gym.py` receives the user's choices and manages the system.
-- `member.py` stores member details.
-- `membership.py` stores membership plan details.
-- `payment.py` stores payment details.
-- `members.txt` keeps member information saved between sessions.
-
-For example, when someone adds a new member, `main.py` collects their information and creates a `Member` object. It then sends that object to `gym.py`, which adds it to the members list.
-
-### 1. member.py
-
-This file contains the `Member` class.
-
-It stores:
-- Member ID
+It stores:Member ID
 - Name
 - Age
-- Phone number
+Phone number
 
-It also includes methods to display member information, update a phone number and return member details.
+It provides methods for displaying member information, updating phone numbers, and retrieving details. ### 2. membership.py
 
-### 2. membership.py
+Membership class is in this file.
 
-This file contains the `Membership` class.
+It stores:Name of plan
+Duration of membership
+The cost
 
-It stores:
-- Plan name
-- Membership duration
-- Price
+It lets the programme display plans, update prices, and return membership information.
 
-It also allows the program to display a plan, update its price and return membership information.
+#3. payment.py
 
-### 3. payment.py
+Payment class is in this file.
 
-This file contains the `Payment` class.
+It stores:Payment ID
+Member ID
+Payment sum
+Status of payment
 
-It stores:
-- Payment ID
-- Member ID
-- Payment amount
-- Payment status
+New payments start Unpaid. You can also change the status to Paid.
 
-New payments start with the status `Unpaid`. There is also a method to change the status to `Paid`.
+#4. gym.py
 
-### 4. gym.py
+Gym class is in this file.
 
-This file contains the `Gym` class.
+It controls the main system components.
 
-It is responsible for managing the main parts of the system.
+Includes methods to:Get members.
+Member display.
+Search for members.
+Deleting members.
+Include memberships.Show membership plans.
+Register payments.
+Show payments.
+Save and load member data.
 
-It includes methods to:
-- Add members.
-- Display members.
-- Search for members.
-- Remove members.
-- Add membership plans.
-- Display membership plans.
-- Record payments.
-- Display payments.
-- Save and load member information.
+Fifth, main.py
 
-### 5. main.py
+Project main file.
 
-This is the main file of the project.
+It creates the gym, menu, and imports classes from other files.
 
-It imports the classes from the other files, creates the gym and displays the menu.
+It calls gym.py's correct methods based on user selections.
 
-It also receives the user's choices and calls the correct methods from `gym.py`.
+Six. members.txt
 
-### 6. members.txt
+This file stores member data for programme startup.
 
-This file stores member information so it can be loaded again when the program starts.
+As an example:
 
-For example:
+12.34, John, 20.9887
 
-```text
-1234,John,20,9887
-```
 
-Each member is saved on a separate line.
+On separate lines, each member is saved.
 
-The program creates this file automatically when member information is saved.
+This file is automatically created when member data is saved.
 
-## Future Improvements
+If I continue developing this project, I may add:
 
-If I continue developing this project I would probably like to add:
+Members can update information.
+Option to mark payments paid.
+- Saving and loading membership plans and payments.
+A duplicate member ID prevention system.
+- Verifying a member before recording a payment.
+- Payment totalling feature.
+A better JSON or database storage method.
+- Membership start and end dates.
 
-- An option to update member information.
-- An option to mark payments as paid.
-- The ability to save and load membership plans and payments.
-- A system to prevent duplicate member IDs.
-- A check to make sure a member exists before recording a payment.
-- A feature to calculate the total payments received.
-- A better way to store information using JSON or a database.
-- Membership joining and expiry dates.
+Final thoughts
 
-## Final Thoughts
+Building this project improved my Python knowledge of classes, objects, functions, lists, and files.
 
-Building this project helped me understand Python better, especially classes, objects, functions, lists and file handling
+I learned how to split a large programme into smaller files instead of one.
 
-I also learned how to split a larger program into smaller files instead of putting everything into one file.
-
-This was a good learning experience and a chance to practise what I have learned in Python in my class with my professor.
+I learned a lot and got to practice Python with my professor.
 
 ---
-
-**Rao Muhammad Ibrahim**
+Rao Muhammad Ibrahim
