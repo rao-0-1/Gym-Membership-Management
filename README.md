@@ -118,9 +118,9 @@ Each Python file has its own responsibility.
 
 ## How to Use the Program
 
-When you run `main.py`, the following menu appears:
+When you run `main.py`, the following menu appears
 
-##```text
+```text
 ================================
    GYM MEMBERSHIP MANAGEMENT
 ================================
