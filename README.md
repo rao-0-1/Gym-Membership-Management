@@ -2,11 +2,7 @@
 
 ## About My Project
 
-This is a simple Python project I made to help a gym manage its members and payments.
-
-The programme runs in the terminal and lets users add members, search for members, remove members, add membership plans and record payments.
-
-I made this project to practise Python and learn how to use classes, objects and different Python files.
+This is a simple Python project I made to help a gym manage its members and payments and this program runs in the terminal and lets users add members, search for members, remove members, add membership plans and record payments. I also made this project to practice Python and learn how to use classes, objects and different Python files.
 
 ## Project Features
 
@@ -29,16 +25,14 @@ To run this project you need:
 - PyCharm or another code editor
 - Terminal
 
-I used Python and PyCharm on my MacBook.
+I used PyCharm on my MacBook.
 
 ## How to Run
 
-First create a folder called `gym_project`.
-
-Inside the folder create these files:
+First create a folder called `gym_project` and inside the folder create these files
 
 ```text
-gym_project/
+gym_project
 main.py
 gym.py
 member.py
@@ -47,9 +41,7 @@ payment.py
 members.txt
 ```
 
-Add the correct code to each file.
-
-Open the terminal and enter:
+Add the correct code to each file then open a terminal and enter
 
 ```bash
 cd gym_project
@@ -74,13 +66,7 @@ When you start the programme you will see these options:
 9. Exit
 ```
 
-Choose a number depending on what you want to do.
-
-For example you can add a new member with their ID name age and phone number.
-
-You can also add membership plans and record payments.
-
-Choose option 9 when you want to exit and save the members.
+Choose a number depending on what you want to do. For example you, can add a new member with their ID name age and phone number and also add membership plans and record payments then choose option 9 when you want to exit and save the members.
 
 ## My Python Files
 
@@ -94,11 +80,11 @@ This file manages the gym and its members plans and payments.
 
 **member.py**
 
-This file stores member details like name age ID and phone number.
+This file stores member details like name, age, ID, and phone number.
 
 **membership.py**
 
-This file stores the membership name duration and price.
+This file stores the membership name, duration, and price.
 
 **payment.py**
 
@@ -121,13 +107,7 @@ In the future I would like to:
 
 ## Final Thoughts
 
-I enjoyed making this project because it helped me practise Python.
-
-I learned how to use classes and objects and how to connect different Python files.
-
-I also made some mistakes along the way but fixing them helped me understand coding better.
-
-Overall it was a good experience and helped me improve my Python skills.
+I enjoyed making this project because it helped me practice Python, and I also learned how to use classes and objects and how to connect different Python files I did also made some mistakes along the way but fixing them helped me understand my code better, but overall it was a good experience and helped me improve my Python skills.
 
 ---
 
