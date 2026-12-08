@@ -19,7 +19,6 @@ The main goal of this project was to practise Python, learn how to use classes a
 7. [Code Overview](#code-overview)
 8. [Limitations](#limitations)
 9. [Future Improvements](#future-improvements)
-10. [Troubleshooting](#troubleshooting)
 
 ## Project Features
 
