@@ -29,7 +29,7 @@ I used PyCharm on my MacBook.
 
 ## How to Run
 
-First create a folder called `gym_project` and inside the folder create these files
+First create a folder called gym_project and inside the folder create these files
 
 ```text
 gym_project
